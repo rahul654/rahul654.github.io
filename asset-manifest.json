@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/static/css/main.2a1e63a5.css",
+    "main.js": "/static/js/main.a1a49a4b.js",
+    "static/js/787.5c0b2d12.chunk.js": "/static/js/787.5c0b2d12.chunk.js",
+    "static/media/2.jpg": "/static/media/2.5c205d6f2d789aa39c46.jpg",
+    "static/media/1.jpeg": "/static/media/1.6f0120c487ffb2d27539.jpeg",
+    "static/media/codeEditor.png": "/static/media/codeEditor.1b585492490c8c1cace9.png",
+    "static/media/blog.png": "/static/media/blog.fb8ab7f271a937d5fc01.png",
+    "static/media/3.jpg": "/static/media/3.6d09b0036af776c896cd.jpg",
+    "static/media/4.jpg": "/static/media/4.b96192d83fe3ace2dfc4.jpg",
+    "static/media/chatify.png": "/static/media/chatify.7206044e0b5cdad44726.png",
+    "static/media/home-bg.jpg": "/static/media/home-bg.dc52d5d40a40b13154b0.jpg",
+    "static/media/pre.svg": "/static/media/pre.d4812f51c8c80976eaab.svg",
+    "index.html": "/index.html",
+    "main.2a1e63a5.css.map": "/static/css/main.2a1e63a5.css.map",
+    "main.a1a49a4b.js.map": "/static/js/main.a1a49a4b.js.map",
+    "787.5c0b2d12.chunk.js.map": "/static/js/787.5c0b2d12.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2a1e63a5.css",
+    "static/js/main.a1a49a4b.js"
+  ]
+}
